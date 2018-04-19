@@ -4,6 +4,7 @@
 Cuando se plantea un ejercicio, parece muy intuitivo intentar resolver lo máximo posible por CSS para no cargar el JS. No obstante, hay que tener cuidado.
 Como aprendizaje de estos días, aunque yo pensaba que reducir la cantidad de líneas de código de JS era una buena idea, ayer me di cuenta de la importancia de planificar y tener claro lo que es estilo y funcionalidad y crear CSS y JS en base a eso. Además, me pareció más fácil el desarrollo de TDD cuando el código no depende de estilos. 
 Ejemplo: Ayer intenté cambiar de posición un elemento usando un atributo de estilo (position, right) pero no conseguí sacar el test correctamente:
+
 INDEX.HTML
       <div class="firstContainer">
           <p class="text" id="text">What's up?</p>
