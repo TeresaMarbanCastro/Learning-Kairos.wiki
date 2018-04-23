@@ -1,6 +1,7 @@
 FUNCIÓN **PURA**: hace referencia a variables que se definen en su scope o a sus argumentos.
 
 FUNCIÓN **CLOSURE**: hace referencia a variables que no están en su scope.
+
 Las variables son visibles de fuera hacia dentro. Pero no de dentro hacia fuera.
 Toda función que se refiere a variables que son de fuera ES UNA CLOSURE. 
 
