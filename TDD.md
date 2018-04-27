@@ -1,5 +1,5 @@
 Antes de programar una funcionalidad, se desarrollan test para probarlas. 
-**TDD **  Test Driven Development: Desarrollo guiado por tests se basa en tres hitos en la creación de código: 
+**TDD** Test Driven Development: Desarrollo guiado por tests se basa en tres hitos en la creación de código: 
 
 1: **Red**: escribo mi test, y me aseguro que es un test que queda en rojo (da error).
 
