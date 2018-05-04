@@ -5,5 +5,6 @@ Mientras que el **shallow copy** sólo copia lo principal. Es una copia de la co
 
 En el caso de Arrays y objetos hay también distinción. 
 
-
+En este ejemplo se ve que al copiar una variable e igualar su valor, no se modifica la original, ya que se trata de objetos primitivos.
+![Shallow Copy](Learning-Kairos/100.png)
 	
